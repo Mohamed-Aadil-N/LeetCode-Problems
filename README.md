@@ -25,6 +25,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0506-relative-ranks](https://github.com/Mohamed-Aadil-N/LeetCode-Problems/tree/master/0506-relative-ranks) |
 | [0561-array-partition](https://github.com/Mohamed-Aadil-N/LeetCode-Problems/tree/master/0561-array-partition) |
 | [0704-binary-search](https://github.com/Mohamed-Aadil-N/LeetCode-Problems/tree/master/0704-binary-search) |
+| [1046-last-stone-weight](https://github.com/Mohamed-Aadil-N/LeetCode-Problems/tree/master/1046-last-stone-weight) |
 | [1351-count-negative-numbers-in-a-sorted-matrix](https://github.com/Mohamed-Aadil-N/LeetCode-Problems/tree/master/1351-count-negative-numbers-in-a-sorted-matrix) |
 | [2352-equal-row-and-column-pairs](https://github.com/Mohamed-Aadil-N/LeetCode-Problems/tree/master/2352-equal-row-and-column-pairs) |
 ## Dynamic Programming
@@ -188,6 +189,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0215-kth-largest-element-in-an-array](https://github.com/Mohamed-Aadil-N/LeetCode-Problems/tree/master/0215-kth-largest-element-in-an-array) |
 | [0506-relative-ranks](https://github.com/Mohamed-Aadil-N/LeetCode-Problems/tree/master/0506-relative-ranks) |
+| [1046-last-stone-weight](https://github.com/Mohamed-Aadil-N/LeetCode-Problems/tree/master/1046-last-stone-weight) |
 ## Quickselect
 |  |
 | ------- |
