@@ -10,8 +10,8 @@ class Solution {
         for(int num : map.keySet()){
             pq.offer(num);
             if(pq.size()>k){
-                pq.poll();
-            }
+               pq.poll();
+           }
         }
         for(int i=0 ; i<k ; i++){
             res[i] = pq.poll();
