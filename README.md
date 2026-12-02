@@ -25,6 +25,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0455-assign-cookies](https://github.com/Mohamed-Aadil-N/LeetCode-Problems/tree/master/0455-assign-cookies) |
 | [0506-relative-ranks](https://github.com/Mohamed-Aadil-N/LeetCode-Problems/tree/master/0506-relative-ranks) |
 | [0561-array-partition](https://github.com/Mohamed-Aadil-N/LeetCode-Problems/tree/master/0561-array-partition) |
+| [0692-top-k-frequent-words](https://github.com/Mohamed-Aadil-N/LeetCode-Problems/tree/master/0692-top-k-frequent-words) |
 | [0704-binary-search](https://github.com/Mohamed-Aadil-N/LeetCode-Problems/tree/master/0704-binary-search) |
 | [1046-last-stone-weight](https://github.com/Mohamed-Aadil-N/LeetCode-Problems/tree/master/1046-last-stone-weight) |
 | [1351-count-negative-numbers-in-a-sorted-matrix](https://github.com/Mohamed-Aadil-N/LeetCode-Problems/tree/master/1351-count-negative-numbers-in-a-sorted-matrix) |
@@ -107,6 +108,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0455-assign-cookies](https://github.com/Mohamed-Aadil-N/LeetCode-Problems/tree/master/0455-assign-cookies) |
 | [0506-relative-ranks](https://github.com/Mohamed-Aadil-N/LeetCode-Problems/tree/master/0506-relative-ranks) |
 | [0561-array-partition](https://github.com/Mohamed-Aadil-N/LeetCode-Problems/tree/master/0561-array-partition) |
+| [0692-top-k-frequent-words](https://github.com/Mohamed-Aadil-N/LeetCode-Problems/tree/master/0692-top-k-frequent-words) |
 | [0791-custom-sort-string](https://github.com/Mohamed-Aadil-N/LeetCode-Problems/tree/master/0791-custom-sort-string) |
 | [2099-find-subsequence-of-length-k-with-the-largest-sum](https://github.com/Mohamed-Aadil-N/LeetCode-Problems/tree/master/2099-find-subsequence-of-length-k-with-the-largest-sum) |
 ## String
@@ -120,6 +122,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0097-interleaving-string](https://github.com/Mohamed-Aadil-N/LeetCode-Problems/tree/master/0097-interleaving-string) |
 | [0224-basic-calculator](https://github.com/Mohamed-Aadil-N/LeetCode-Problems/tree/master/0224-basic-calculator) |
 | [0409-longest-palindrome](https://github.com/Mohamed-Aadil-N/LeetCode-Problems/tree/master/0409-longest-palindrome) |
+| [0692-top-k-frequent-words](https://github.com/Mohamed-Aadil-N/LeetCode-Problems/tree/master/0692-top-k-frequent-words) |
 | [0791-custom-sort-string](https://github.com/Mohamed-Aadil-N/LeetCode-Problems/tree/master/0791-custom-sort-string) |
 | [1910-remove-all-occurrences-of-a-substring](https://github.com/Mohamed-Aadil-N/LeetCode-Problems/tree/master/1910-remove-all-occurrences-of-a-substring) |
 ## Recursion
@@ -147,6 +150,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0169-majority-element](https://github.com/Mohamed-Aadil-N/LeetCode-Problems/tree/master/0169-majority-element) |
 | [0347-top-k-frequent-elements](https://github.com/Mohamed-Aadil-N/LeetCode-Problems/tree/master/0347-top-k-frequent-elements) |
 | [0409-longest-palindrome](https://github.com/Mohamed-Aadil-N/LeetCode-Problems/tree/master/0409-longest-palindrome) |
+| [0692-top-k-frequent-words](https://github.com/Mohamed-Aadil-N/LeetCode-Problems/tree/master/0692-top-k-frequent-words) |
 | [0791-custom-sort-string](https://github.com/Mohamed-Aadil-N/LeetCode-Problems/tree/master/0791-custom-sort-string) |
 | [2099-find-subsequence-of-length-k-with-the-largest-sum](https://github.com/Mohamed-Aadil-N/LeetCode-Problems/tree/master/2099-find-subsequence-of-length-k-with-the-largest-sum) |
 | [2352-equal-row-and-column-pairs](https://github.com/Mohamed-Aadil-N/LeetCode-Problems/tree/master/2352-equal-row-and-column-pairs) |
@@ -160,6 +164,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0169-majority-element](https://github.com/Mohamed-Aadil-N/LeetCode-Problems/tree/master/0169-majority-element) |
 | [0347-top-k-frequent-elements](https://github.com/Mohamed-Aadil-N/LeetCode-Problems/tree/master/0347-top-k-frequent-elements) |
 | [0561-array-partition](https://github.com/Mohamed-Aadil-N/LeetCode-Problems/tree/master/0561-array-partition) |
+| [0692-top-k-frequent-words](https://github.com/Mohamed-Aadil-N/LeetCode-Problems/tree/master/0692-top-k-frequent-words) |
 ## Quicksort
 |  |
 | ------- |
@@ -201,6 +206,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0295-find-median-from-data-stream](https://github.com/Mohamed-Aadil-N/LeetCode-Problems/tree/master/0295-find-median-from-data-stream) |
 | [0347-top-k-frequent-elements](https://github.com/Mohamed-Aadil-N/LeetCode-Problems/tree/master/0347-top-k-frequent-elements) |
 | [0506-relative-ranks](https://github.com/Mohamed-Aadil-N/LeetCode-Problems/tree/master/0506-relative-ranks) |
+| [0692-top-k-frequent-words](https://github.com/Mohamed-Aadil-N/LeetCode-Problems/tree/master/0692-top-k-frequent-words) |
 | [1046-last-stone-weight](https://github.com/Mohamed-Aadil-N/LeetCode-Problems/tree/master/1046-last-stone-weight) |
 | [2099-find-subsequence-of-length-k-with-the-largest-sum](https://github.com/Mohamed-Aadil-N/LeetCode-Problems/tree/master/2099-find-subsequence-of-length-k-with-the-largest-sum) |
 ## Quickselect
@@ -220,4 +226,9 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0347-top-k-frequent-elements](https://github.com/Mohamed-Aadil-N/LeetCode-Problems/tree/master/0347-top-k-frequent-elements) |
+| [0692-top-k-frequent-words](https://github.com/Mohamed-Aadil-N/LeetCode-Problems/tree/master/0692-top-k-frequent-words) |
+## Trie
+|  |
+| ------- |
+| [0692-top-k-frequent-words](https://github.com/Mohamed-Aadil-N/LeetCode-Problems/tree/master/0692-top-k-frequent-words) |
 <!---LeetCode Topics End-->
