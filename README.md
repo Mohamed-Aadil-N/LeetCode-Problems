@@ -11,6 +11,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0035-search-insert-position](https://github.com/Mohamed-Aadil-N/LeetCode-Problems/tree/master/0035-search-insert-position) |
 | [0049-group-anagrams](https://github.com/Mohamed-Aadil-N/LeetCode-Problems/tree/master/0049-group-anagrams) |
 | [0055-jump-game](https://github.com/Mohamed-Aadil-N/LeetCode-Problems/tree/master/0055-jump-game) |
+| [0075-sort-colors](https://github.com/Mohamed-Aadil-N/LeetCode-Problems/tree/master/0075-sort-colors) |
 | [0118-pascals-triangle](https://github.com/Mohamed-Aadil-N/LeetCode-Problems/tree/master/0118-pascals-triangle) |
 | [0119-pascals-triangle-ii](https://github.com/Mohamed-Aadil-N/LeetCode-Problems/tree/master/0119-pascals-triangle-ii) |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/Mohamed-Aadil-N/LeetCode-Problems/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
@@ -86,6 +87,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0011-container-with-most-water](https://github.com/Mohamed-Aadil-N/LeetCode-Problems/tree/master/0011-container-with-most-water) |
 | [0015-3sum](https://github.com/Mohamed-Aadil-N/LeetCode-Problems/tree/master/0015-3sum) |
 | [0016-3sum-closest](https://github.com/Mohamed-Aadil-N/LeetCode-Problems/tree/master/0016-3sum-closest) |
+| [0075-sort-colors](https://github.com/Mohamed-Aadil-N/LeetCode-Problems/tree/master/0075-sort-colors) |
 | [0295-find-median-from-data-stream](https://github.com/Mohamed-Aadil-N/LeetCode-Problems/tree/master/0295-find-median-from-data-stream) |
 | [0455-assign-cookies](https://github.com/Mohamed-Aadil-N/LeetCode-Problems/tree/master/0455-assign-cookies) |
 | [3884-first-matching-character-from-both-ends](https://github.com/Mohamed-Aadil-N/LeetCode-Problems/tree/master/3884-first-matching-character-from-both-ends) |
@@ -106,6 +108,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0015-3sum](https://github.com/Mohamed-Aadil-N/LeetCode-Problems/tree/master/0015-3sum) |
 | [0016-3sum-closest](https://github.com/Mohamed-Aadil-N/LeetCode-Problems/tree/master/0016-3sum-closest) |
 | [0049-group-anagrams](https://github.com/Mohamed-Aadil-N/LeetCode-Problems/tree/master/0049-group-anagrams) |
+| [0075-sort-colors](https://github.com/Mohamed-Aadil-N/LeetCode-Problems/tree/master/0075-sort-colors) |
 | [0169-majority-element](https://github.com/Mohamed-Aadil-N/LeetCode-Problems/tree/master/0169-majority-element) |
 | [0215-kth-largest-element-in-an-array](https://github.com/Mohamed-Aadil-N/LeetCode-Problems/tree/master/0215-kth-largest-element-in-an-array) |
 | [0295-find-median-from-data-stream](https://github.com/Mohamed-Aadil-N/LeetCode-Problems/tree/master/0295-find-median-from-data-stream) |
@@ -178,6 +181,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Quicksort
 |  |
 | ------- |
+| [0075-sort-colors](https://github.com/Mohamed-Aadil-N/LeetCode-Problems/tree/master/0075-sort-colors) |
 | [0455-assign-cookies](https://github.com/Mohamed-Aadil-N/LeetCode-Problems/tree/master/0455-assign-cookies) |
 ## Tree
 |  |
@@ -247,4 +251,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0238-product-of-array-except-self](https://github.com/Mohamed-Aadil-N/LeetCode-Problems/tree/master/0238-product-of-array-except-self) |
 | [0560-subarray-sum-equals-k](https://github.com/Mohamed-Aadil-N/LeetCode-Problems/tree/master/0560-subarray-sum-equals-k) |
+## Bubble Sort
+|  |
+| ------- |
+| [0075-sort-colors](https://github.com/Mohamed-Aadil-N/LeetCode-Problems/tree/master/0075-sort-colors) |
 <!---LeetCode Topics End-->
