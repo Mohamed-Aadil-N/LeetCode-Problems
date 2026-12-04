@@ -87,6 +87,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0016-3sum-closest](https://github.com/Mohamed-Aadil-N/LeetCode-Problems/tree/master/0016-3sum-closest) |
 | [0295-find-median-from-data-stream](https://github.com/Mohamed-Aadil-N/LeetCode-Problems/tree/master/0295-find-median-from-data-stream) |
 | [0455-assign-cookies](https://github.com/Mohamed-Aadil-N/LeetCode-Problems/tree/master/0455-assign-cookies) |
+| [3884-first-matching-character-from-both-ends](https://github.com/Mohamed-Aadil-N/LeetCode-Problems/tree/master/3884-first-matching-character-from-both-ends) |
 ## Greedy
 |  |
 | ------- |
@@ -129,6 +130,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0692-top-k-frequent-words](https://github.com/Mohamed-Aadil-N/LeetCode-Problems/tree/master/0692-top-k-frequent-words) |
 | [0791-custom-sort-string](https://github.com/Mohamed-Aadil-N/LeetCode-Problems/tree/master/0791-custom-sort-string) |
 | [1910-remove-all-occurrences-of-a-substring](https://github.com/Mohamed-Aadil-N/LeetCode-Problems/tree/master/1910-remove-all-occurrences-of-a-substring) |
+| [3884-first-matching-character-from-both-ends](https://github.com/Mohamed-Aadil-N/LeetCode-Problems/tree/master/3884-first-matching-character-from-both-ends) |
 ## Recursion
 |  |
 | ------- |
