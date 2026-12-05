@@ -48,6 +48,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/Mohamed-Aadil-N/LeetCode-Problems/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
 | [0123-best-time-to-buy-and-sell-stock-iii](https://github.com/Mohamed-Aadil-N/LeetCode-Problems/tree/master/0123-best-time-to-buy-and-sell-stock-iii) |
 | [0124-binary-tree-maximum-path-sum](https://github.com/Mohamed-Aadil-N/LeetCode-Problems/tree/master/0124-binary-tree-maximum-path-sum) |
+| [0338-counting-bits](https://github.com/Mohamed-Aadil-N/LeetCode-Problems/tree/master/0338-counting-bits) |
 | [0446-arithmetic-slices-ii-subsequence](https://github.com/Mohamed-Aadil-N/LeetCode-Problems/tree/master/0446-arithmetic-slices-ii-subsequence) |
 ## Math
 |  |
@@ -148,6 +149,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0067-add-binary](https://github.com/Mohamed-Aadil-N/LeetCode-Problems/tree/master/0067-add-binary) |
 | [0191-number-of-1-bits](https://github.com/Mohamed-Aadil-N/LeetCode-Problems/tree/master/0191-number-of-1-bits) |
+| [0338-counting-bits](https://github.com/Mohamed-Aadil-N/LeetCode-Problems/tree/master/0338-counting-bits) |
 ## Simulation
 |  |
 | ------- |
