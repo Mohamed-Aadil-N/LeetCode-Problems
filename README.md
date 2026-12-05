@@ -154,6 +154,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0191-number-of-1-bits](https://github.com/Mohamed-Aadil-N/LeetCode-Problems/tree/master/0191-number-of-1-bits) |
 | [0231-power-of-two](https://github.com/Mohamed-Aadil-N/LeetCode-Problems/tree/master/0231-power-of-two) |
 | [0338-counting-bits](https://github.com/Mohamed-Aadil-N/LeetCode-Problems/tree/master/0338-counting-bits) |
+| [0461-hamming-distance](https://github.com/Mohamed-Aadil-N/LeetCode-Problems/tree/master/0461-hamming-distance) |
 ## Simulation
 |  |
 | ------- |
