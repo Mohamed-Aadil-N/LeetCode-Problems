@@ -58,6 +58,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0070-climbing-stairs](https://github.com/Mohamed-Aadil-N/LeetCode-Problems/tree/master/0070-climbing-stairs) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/Mohamed-Aadil-N/LeetCode-Problems/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0224-basic-calculator](https://github.com/Mohamed-Aadil-N/LeetCode-Problems/tree/master/0224-basic-calculator) |
+| [0231-power-of-two](https://github.com/Mohamed-Aadil-N/LeetCode-Problems/tree/master/0231-power-of-two) |
 | [0441-arranging-coins](https://github.com/Mohamed-Aadil-N/LeetCode-Problems/tree/master/0441-arranging-coins) |
 | [0507-perfect-number](https://github.com/Mohamed-Aadil-N/LeetCode-Problems/tree/master/0507-perfect-number) |
 ## Memoization
@@ -143,6 +144,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0010-regular-expression-matching](https://github.com/Mohamed-Aadil-N/LeetCode-Problems/tree/master/0010-regular-expression-matching) |
 | [0224-basic-calculator](https://github.com/Mohamed-Aadil-N/LeetCode-Problems/tree/master/0224-basic-calculator) |
+| [0231-power-of-two](https://github.com/Mohamed-Aadil-N/LeetCode-Problems/tree/master/0231-power-of-two) |
 | [0234-palindrome-linked-list](https://github.com/Mohamed-Aadil-N/LeetCode-Problems/tree/master/0234-palindrome-linked-list) |
 ## Bit Manipulation
 |  |
@@ -150,6 +152,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0067-add-binary](https://github.com/Mohamed-Aadil-N/LeetCode-Problems/tree/master/0067-add-binary) |
 | [0190-reverse-bits](https://github.com/Mohamed-Aadil-N/LeetCode-Problems/tree/master/0190-reverse-bits) |
 | [0191-number-of-1-bits](https://github.com/Mohamed-Aadil-N/LeetCode-Problems/tree/master/0191-number-of-1-bits) |
+| [0231-power-of-two](https://github.com/Mohamed-Aadil-N/LeetCode-Problems/tree/master/0231-power-of-two) |
 | [0338-counting-bits](https://github.com/Mohamed-Aadil-N/LeetCode-Problems/tree/master/0338-counting-bits) |
 ## Simulation
 |  |
