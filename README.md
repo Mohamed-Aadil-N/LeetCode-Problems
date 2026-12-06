@@ -134,6 +134,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0012-integer-to-roman](https://github.com/Mohamed-Aadil-N/LeetCode-Problems/tree/master/0012-integer-to-roman) |
 | [0049-group-anagrams](https://github.com/Mohamed-Aadil-N/LeetCode-Problems/tree/master/0049-group-anagrams) |
 | [0067-add-binary](https://github.com/Mohamed-Aadil-N/LeetCode-Problems/tree/master/0067-add-binary) |
+| [0076-minimum-window-substring](https://github.com/Mohamed-Aadil-N/LeetCode-Problems/tree/master/0076-minimum-window-substring) |
 | [0091-decode-ways](https://github.com/Mohamed-Aadil-N/LeetCode-Problems/tree/master/0091-decode-ways) |
 | [0097-interleaving-string](https://github.com/Mohamed-Aadil-N/LeetCode-Problems/tree/master/0097-interleaving-string) |
 | [0224-basic-calculator](https://github.com/Mohamed-Aadil-N/LeetCode-Problems/tree/master/0224-basic-calculator) |
@@ -173,6 +174,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0001-two-sum](https://github.com/Mohamed-Aadil-N/LeetCode-Problems/tree/master/0001-two-sum) |
 | [0012-integer-to-roman](https://github.com/Mohamed-Aadil-N/LeetCode-Problems/tree/master/0012-integer-to-roman) |
 | [0049-group-anagrams](https://github.com/Mohamed-Aadil-N/LeetCode-Problems/tree/master/0049-group-anagrams) |
+| [0076-minimum-window-substring](https://github.com/Mohamed-Aadil-N/LeetCode-Problems/tree/master/0076-minimum-window-substring) |
 | [0128-longest-consecutive-sequence](https://github.com/Mohamed-Aadil-N/LeetCode-Problems/tree/master/0128-longest-consecutive-sequence) |
 | [0169-majority-element](https://github.com/Mohamed-Aadil-N/LeetCode-Problems/tree/master/0169-majority-element) |
 | [0347-top-k-frequent-elements](https://github.com/Mohamed-Aadil-N/LeetCode-Problems/tree/master/0347-top-k-frequent-elements) |
@@ -277,4 +279,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0075-sort-colors](https://github.com/Mohamed-Aadil-N/LeetCode-Problems/tree/master/0075-sort-colors) |
+## Sliding Window
+|  |
+| ------- |
+| [0076-minimum-window-substring](https://github.com/Mohamed-Aadil-N/LeetCode-Problems/tree/master/0076-minimum-window-substring) |
 <!---LeetCode Topics End-->
