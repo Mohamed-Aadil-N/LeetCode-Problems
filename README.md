@@ -33,6 +33,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0561-array-partition](https://github.com/Mohamed-Aadil-N/LeetCode-Problems/tree/master/0561-array-partition) |
 | [0692-top-k-frequent-words](https://github.com/Mohamed-Aadil-N/LeetCode-Problems/tree/master/0692-top-k-frequent-words) |
 | [0704-binary-search](https://github.com/Mohamed-Aadil-N/LeetCode-Problems/tree/master/0704-binary-search) |
+| [0994-rotting-oranges](https://github.com/Mohamed-Aadil-N/LeetCode-Problems/tree/master/0994-rotting-oranges) |
 | [0997-find-the-town-judge](https://github.com/Mohamed-Aadil-N/LeetCode-Problems/tree/master/0997-find-the-town-judge) |
 | [1046-last-stone-weight](https://github.com/Mohamed-Aadil-N/LeetCode-Problems/tree/master/1046-last-stone-weight) |
 | [1054-distant-barcodes](https://github.com/Mohamed-Aadil-N/LeetCode-Problems/tree/master/1054-distant-barcodes) |
@@ -83,6 +84,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Matrix
 |  |
 | ------- |
+| [0994-rotting-oranges](https://github.com/Mohamed-Aadil-N/LeetCode-Problems/tree/master/0994-rotting-oranges) |
 | [1351-count-negative-numbers-in-a-sorted-matrix](https://github.com/Mohamed-Aadil-N/LeetCode-Problems/tree/master/1351-count-negative-numbers-in-a-sorted-matrix) |
 | [2352-equal-row-and-column-pairs](https://github.com/Mohamed-Aadil-N/LeetCode-Problems/tree/master/2352-equal-row-and-column-pairs) |
 | [3898-find-the-degree-of-each-vertex](https://github.com/Mohamed-Aadil-N/LeetCode-Problems/tree/master/3898-find-the-degree-of-each-vertex) |
@@ -322,5 +324,6 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Breadth-First Search
 |  |
 | ------- |
+| [0994-rotting-oranges](https://github.com/Mohamed-Aadil-N/LeetCode-Problems/tree/master/0994-rotting-oranges) |
 | [1971-find-if-path-exists-in-graph](https://github.com/Mohamed-Aadil-N/LeetCode-Problems/tree/master/1971-find-if-path-exists-in-graph) |
 <!---LeetCode Topics End-->
