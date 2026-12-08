@@ -33,6 +33,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0561-array-partition](https://github.com/Mohamed-Aadil-N/LeetCode-Problems/tree/master/0561-array-partition) |
 | [0692-top-k-frequent-words](https://github.com/Mohamed-Aadil-N/LeetCode-Problems/tree/master/0692-top-k-frequent-words) |
 | [0704-binary-search](https://github.com/Mohamed-Aadil-N/LeetCode-Problems/tree/master/0704-binary-search) |
+| [0997-find-the-town-judge](https://github.com/Mohamed-Aadil-N/LeetCode-Problems/tree/master/0997-find-the-town-judge) |
 | [1046-last-stone-weight](https://github.com/Mohamed-Aadil-N/LeetCode-Problems/tree/master/1046-last-stone-weight) |
 | [1054-distant-barcodes](https://github.com/Mohamed-Aadil-N/LeetCode-Problems/tree/master/1054-distant-barcodes) |
 | [1351-count-negative-numbers-in-a-sorted-matrix](https://github.com/Mohamed-Aadil-N/LeetCode-Problems/tree/master/1351-count-negative-numbers-in-a-sorted-matrix) |
@@ -190,6 +191,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0560-subarray-sum-equals-k](https://github.com/Mohamed-Aadil-N/LeetCode-Problems/tree/master/0560-subarray-sum-equals-k) |
 | [0692-top-k-frequent-words](https://github.com/Mohamed-Aadil-N/LeetCode-Problems/tree/master/0692-top-k-frequent-words) |
 | [0791-custom-sort-string](https://github.com/Mohamed-Aadil-N/LeetCode-Problems/tree/master/0791-custom-sort-string) |
+| [0997-find-the-town-judge](https://github.com/Mohamed-Aadil-N/LeetCode-Problems/tree/master/0997-find-the-town-judge) |
 | [1054-distant-barcodes](https://github.com/Mohamed-Aadil-N/LeetCode-Problems/tree/master/1054-distant-barcodes) |
 | [2099-find-subsequence-of-length-k-with-the-largest-sum](https://github.com/Mohamed-Aadil-N/LeetCode-Problems/tree/master/2099-find-subsequence-of-length-k-with-the-largest-sum) |
 | [2352-equal-row-and-column-pairs](https://github.com/Mohamed-Aadil-N/LeetCode-Problems/tree/master/2352-equal-row-and-column-pairs) |
@@ -304,4 +306,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1863-sum-of-all-subset-xor-totals](https://github.com/Mohamed-Aadil-N/LeetCode-Problems/tree/master/1863-sum-of-all-subset-xor-totals) |
+## Graph Theory
+|  |
+| ------- |
+| [0997-find-the-town-judge](https://github.com/Mohamed-Aadil-N/LeetCode-Problems/tree/master/0997-find-the-town-judge) |
 <!---LeetCode Topics End-->
