@@ -42,6 +42,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2099-find-subsequence-of-length-k-with-the-largest-sum](https://github.com/Mohamed-Aadil-N/LeetCode-Problems/tree/master/2099-find-subsequence-of-length-k-with-the-largest-sum) |
 | [2256-minimum-average-difference](https://github.com/Mohamed-Aadil-N/LeetCode-Problems/tree/master/2256-minimum-average-difference) |
 | [2352-equal-row-and-column-pairs](https://github.com/Mohamed-Aadil-N/LeetCode-Problems/tree/master/2352-equal-row-and-column-pairs) |
+| [3309-maximum-possible-number-by-binary-concatenation](https://github.com/Mohamed-Aadil-N/LeetCode-Problems/tree/master/3309-maximum-possible-number-by-binary-concatenation) |
 | [3898-find-the-degree-of-each-vertex](https://github.com/Mohamed-Aadil-N/LeetCode-Problems/tree/master/3898-find-the-degree-of-each-vertex) |
 ## Dynamic Programming
 |  |
@@ -174,6 +175,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0338-counting-bits](https://github.com/Mohamed-Aadil-N/LeetCode-Problems/tree/master/0338-counting-bits) |
 | [0461-hamming-distance](https://github.com/Mohamed-Aadil-N/LeetCode-Problems/tree/master/0461-hamming-distance) |
 | [1863-sum-of-all-subset-xor-totals](https://github.com/Mohamed-Aadil-N/LeetCode-Problems/tree/master/1863-sum-of-all-subset-xor-totals) |
+| [3309-maximum-possible-number-by-binary-concatenation](https://github.com/Mohamed-Aadil-N/LeetCode-Problems/tree/master/3309-maximum-possible-number-by-binary-concatenation) |
 ## Simulation
 |  |
 | ------- |
@@ -314,6 +316,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1863-sum-of-all-subset-xor-totals](https://github.com/Mohamed-Aadil-N/LeetCode-Problems/tree/master/1863-sum-of-all-subset-xor-totals) |
+| [3309-maximum-possible-number-by-binary-concatenation](https://github.com/Mohamed-Aadil-N/LeetCode-Problems/tree/master/3309-maximum-possible-number-by-binary-concatenation) |
 ## Graph Theory
 |  |
 | ------- |
