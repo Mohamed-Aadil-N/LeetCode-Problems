@@ -211,6 +211,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0128-longest-consecutive-sequence](https://github.com/Mohamed-Aadil-N/LeetCode-Problems/tree/master/0128-longest-consecutive-sequence) |
 | [0547-number-of-provinces](https://github.com/Mohamed-Aadil-N/LeetCode-Problems/tree/master/0547-number-of-provinces) |
+| [0684-redundant-connection](https://github.com/Mohamed-Aadil-N/LeetCode-Problems/tree/master/0684-redundant-connection) |
 | [1971-find-if-path-exists-in-graph](https://github.com/Mohamed-Aadil-N/LeetCode-Problems/tree/master/1971-find-if-path-exists-in-graph) |
 ## Counting Sort
 |  |
@@ -234,6 +235,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0124-binary-tree-maximum-path-sum](https://github.com/Mohamed-Aadil-N/LeetCode-Problems/tree/master/0124-binary-tree-maximum-path-sum) |
 | [0547-number-of-provinces](https://github.com/Mohamed-Aadil-N/LeetCode-Problems/tree/master/0547-number-of-provinces) |
+| [0684-redundant-connection](https://github.com/Mohamed-Aadil-N/LeetCode-Problems/tree/master/0684-redundant-connection) |
 | [0733-flood-fill](https://github.com/Mohamed-Aadil-N/LeetCode-Problems/tree/master/0733-flood-fill) |
 | [1971-find-if-path-exists-in-graph](https://github.com/Mohamed-Aadil-N/LeetCode-Problems/tree/master/1971-find-if-path-exists-in-graph) |
 ## Binary Tree
@@ -329,6 +331,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0547-number-of-provinces](https://github.com/Mohamed-Aadil-N/LeetCode-Problems/tree/master/0547-number-of-provinces) |
+| [0684-redundant-connection](https://github.com/Mohamed-Aadil-N/LeetCode-Problems/tree/master/0684-redundant-connection) |
 | [0997-find-the-town-judge](https://github.com/Mohamed-Aadil-N/LeetCode-Problems/tree/master/0997-find-the-town-judge) |
 | [1791-find-center-of-star-graph](https://github.com/Mohamed-Aadil-N/LeetCode-Problems/tree/master/1791-find-center-of-star-graph) |
 | [1971-find-if-path-exists-in-graph](https://github.com/Mohamed-Aadil-N/LeetCode-Problems/tree/master/1971-find-if-path-exists-in-graph) |
@@ -337,6 +340,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0547-number-of-provinces](https://github.com/Mohamed-Aadil-N/LeetCode-Problems/tree/master/0547-number-of-provinces) |
+| [0684-redundant-connection](https://github.com/Mohamed-Aadil-N/LeetCode-Problems/tree/master/0684-redundant-connection) |
 | [0733-flood-fill](https://github.com/Mohamed-Aadil-N/LeetCode-Problems/tree/master/0733-flood-fill) |
 | [0994-rotting-oranges](https://github.com/Mohamed-Aadil-N/LeetCode-Problems/tree/master/0994-rotting-oranges) |
 | [1971-find-if-path-exists-in-graph](https://github.com/Mohamed-Aadil-N/LeetCode-Problems/tree/master/1971-find-if-path-exists-in-graph) |
