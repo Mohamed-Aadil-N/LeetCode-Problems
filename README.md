@@ -159,6 +159,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0692-top-k-frequent-words](https://github.com/Mohamed-Aadil-N/LeetCode-Problems/tree/master/0692-top-k-frequent-words) |
 | [0791-custom-sort-string](https://github.com/Mohamed-Aadil-N/LeetCode-Problems/tree/master/0791-custom-sort-string) |
 | [1405-longest-happy-string](https://github.com/Mohamed-Aadil-N/LeetCode-Problems/tree/master/1405-longest-happy-string) |
+| [1844-replace-all-digits-with-characters](https://github.com/Mohamed-Aadil-N/LeetCode-Problems/tree/master/1844-replace-all-digits-with-characters) |
 | [1910-remove-all-occurrences-of-a-substring](https://github.com/Mohamed-Aadil-N/LeetCode-Problems/tree/master/1910-remove-all-occurrences-of-a-substring) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/Mohamed-Aadil-N/LeetCode-Problems/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3884-first-matching-character-from-both-ends](https://github.com/Mohamed-Aadil-N/LeetCode-Problems/tree/master/3884-first-matching-character-from-both-ends) |
