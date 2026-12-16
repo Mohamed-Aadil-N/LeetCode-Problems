@@ -384,4 +384,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1584-min-cost-to-connect-all-points](https://github.com/Mohamed-Aadil-N/LeetCode-Problems/tree/master/1584-min-cost-to-connect-all-points) |
+## Database
+|  |
+| ------- |
+| [0595-big-countries](https://github.com/Mohamed-Aadil-N/LeetCode-Problems/tree/master/0595-big-countries) |
 <!---LeetCode Topics End-->
