@@ -49,6 +49,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2256-minimum-average-difference](https://github.com/Mohamed-Aadil-N/LeetCode-Problems/tree/master/2256-minimum-average-difference) |
 | [2352-equal-row-and-column-pairs](https://github.com/Mohamed-Aadil-N/LeetCode-Problems/tree/master/2352-equal-row-and-column-pairs) |
 | [3309-maximum-possible-number-by-binary-concatenation](https://github.com/Mohamed-Aadil-N/LeetCode-Problems/tree/master/3309-maximum-possible-number-by-binary-concatenation) |
+| [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/Mohamed-Aadil-N/LeetCode-Problems/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 | [3898-find-the-degree-of-each-vertex](https://github.com/Mohamed-Aadil-N/LeetCode-Problems/tree/master/3898-find-the-degree-of-each-vertex) |
 ## Dynamic Programming
 |  |
@@ -66,6 +67,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0338-counting-bits](https://github.com/Mohamed-Aadil-N/LeetCode-Problems/tree/master/0338-counting-bits) |
 | [0446-arithmetic-slices-ii-subsequence](https://github.com/Mohamed-Aadil-N/LeetCode-Problems/tree/master/0446-arithmetic-slices-ii-subsequence) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/Mohamed-Aadil-N/LeetCode-Problems/tree/master/2088-count-fertile-pyramids-in-a-land) |
+| [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/Mohamed-Aadil-N/LeetCode-Problems/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 ## Math
 |  |
 | ------- |
