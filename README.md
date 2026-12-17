@@ -51,6 +51,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2352-equal-row-and-column-pairs](https://github.com/Mohamed-Aadil-N/LeetCode-Problems/tree/master/2352-equal-row-and-column-pairs) |
 | [3309-maximum-possible-number-by-binary-concatenation](https://github.com/Mohamed-Aadil-N/LeetCode-Problems/tree/master/3309-maximum-possible-number-by-binary-concatenation) |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/Mohamed-Aadil-N/LeetCode-Problems/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
+| [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/Mohamed-Aadil-N/LeetCode-Problems/tree/master/3872-longest-arithmetic-sequence-after-changing-at-most-one-element) |
 | [3898-find-the-degree-of-each-vertex](https://github.com/Mohamed-Aadil-N/LeetCode-Problems/tree/master/3898-find-the-degree-of-each-vertex) |
 ## Dynamic Programming
 |  |
@@ -350,6 +351,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [1863-sum-of-all-subset-xor-totals](https://github.com/Mohamed-Aadil-N/LeetCode-Problems/tree/master/1863-sum-of-all-subset-xor-totals) |
 | [3309-maximum-possible-number-by-binary-concatenation](https://github.com/Mohamed-Aadil-N/LeetCode-Problems/tree/master/3309-maximum-possible-number-by-binary-concatenation) |
+| [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/Mohamed-Aadil-N/LeetCode-Problems/tree/master/3872-longest-arithmetic-sequence-after-changing-at-most-one-element) |
 ## Graph Theory
 |  |
 | ------- |
