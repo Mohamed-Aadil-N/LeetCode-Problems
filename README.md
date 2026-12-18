@@ -212,6 +212,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0049-group-anagrams](https://github.com/Mohamed-Aadil-N/LeetCode-Problems/tree/master/0049-group-anagrams) |
 | [0076-minimum-window-substring](https://github.com/Mohamed-Aadil-N/LeetCode-Problems/tree/master/0076-minimum-window-substring) |
 | [0128-longest-consecutive-sequence](https://github.com/Mohamed-Aadil-N/LeetCode-Problems/tree/master/0128-longest-consecutive-sequence) |
+| [0146-lru-cache](https://github.com/Mohamed-Aadil-N/LeetCode-Problems/tree/master/0146-lru-cache) |
 | [0169-majority-element](https://github.com/Mohamed-Aadil-N/LeetCode-Problems/tree/master/0169-majority-element) |
 | [0347-top-k-frequent-elements](https://github.com/Mohamed-Aadil-N/LeetCode-Problems/tree/master/0347-top-k-frequent-elements) |
 | [0409-longest-palindrome](https://github.com/Mohamed-Aadil-N/LeetCode-Problems/tree/master/0409-longest-palindrome) |
@@ -285,6 +286,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0083-remove-duplicates-from-sorted-list](https://github.com/Mohamed-Aadil-N/LeetCode-Problems/tree/master/0083-remove-duplicates-from-sorted-list) |
+| [0146-lru-cache](https://github.com/Mohamed-Aadil-N/LeetCode-Problems/tree/master/0146-lru-cache) |
 | [0234-palindrome-linked-list](https://github.com/Mohamed-Aadil-N/LeetCode-Problems/tree/master/0234-palindrome-linked-list) |
 ## Heap (Priority Queue)
 |  |
@@ -306,6 +308,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Design
 |  |
 | ------- |
+| [0146-lru-cache](https://github.com/Mohamed-Aadil-N/LeetCode-Problems/tree/master/0146-lru-cache) |
 | [0295-find-median-from-data-stream](https://github.com/Mohamed-Aadil-N/LeetCode-Problems/tree/master/0295-find-median-from-data-stream) |
 ## Data Stream
 |  |
@@ -402,4 +405,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0084-largest-rectangle-in-histogram](https://github.com/Mohamed-Aadil-N/LeetCode-Problems/tree/master/0084-largest-rectangle-in-histogram) |
+## Doubly-Linked List
+|  |
+| ------- |
+| [0146-lru-cache](https://github.com/Mohamed-Aadil-N/LeetCode-Problems/tree/master/0146-lru-cache) |
 <!---LeetCode Topics End-->
