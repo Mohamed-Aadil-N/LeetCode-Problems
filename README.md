@@ -44,6 +44,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1470-shuffle-the-array](https://github.com/Mohamed-Aadil-N/LeetCode-Problems/tree/master/1470-shuffle-the-array) |
 | [1584-min-cost-to-connect-all-points](https://github.com/Mohamed-Aadil-N/LeetCode-Problems/tree/master/1584-min-cost-to-connect-all-points) |
 | [1863-sum-of-all-subset-xor-totals](https://github.com/Mohamed-Aadil-N/LeetCode-Problems/tree/master/1863-sum-of-all-subset-xor-totals) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/Mohamed-Aadil-N/LeetCode-Problems/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [1992-find-all-groups-of-farmland](https://github.com/Mohamed-Aadil-N/LeetCode-Problems/tree/master/1992-find-all-groups-of-farmland) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/Mohamed-Aadil-N/LeetCode-Problems/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2099-find-subsequence-of-length-k-with-the-largest-sum](https://github.com/Mohamed-Aadil-N/LeetCode-Problems/tree/master/2099-find-subsequence-of-length-k-with-the-largest-sum) |
@@ -125,6 +126,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0234-palindrome-linked-list](https://github.com/Mohamed-Aadil-N/LeetCode-Problems/tree/master/0234-palindrome-linked-list) |
 | [0295-find-median-from-data-stream](https://github.com/Mohamed-Aadil-N/LeetCode-Problems/tree/master/0295-find-median-from-data-stream) |
 | [0455-assign-cookies](https://github.com/Mohamed-Aadil-N/LeetCode-Problems/tree/master/0455-assign-cookies) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/Mohamed-Aadil-N/LeetCode-Problems/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [3884-first-matching-character-from-both-ends](https://github.com/Mohamed-Aadil-N/LeetCode-Problems/tree/master/3884-first-matching-character-from-both-ends) |
 ## Greedy
 |  |
@@ -175,6 +177,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1405-longest-happy-string](https://github.com/Mohamed-Aadil-N/LeetCode-Problems/tree/master/1405-longest-happy-string) |
 | [1844-replace-all-digits-with-characters](https://github.com/Mohamed-Aadil-N/LeetCode-Problems/tree/master/1844-replace-all-digits-with-characters) |
 | [1910-remove-all-occurrences-of-a-substring](https://github.com/Mohamed-Aadil-N/LeetCode-Problems/tree/master/1910-remove-all-occurrences-of-a-substring) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/Mohamed-Aadil-N/LeetCode-Problems/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/Mohamed-Aadil-N/LeetCode-Problems/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3884-first-matching-character-from-both-ends](https://github.com/Mohamed-Aadil-N/LeetCode-Problems/tree/master/3884-first-matching-character-from-both-ends) |
 ## Recursion
