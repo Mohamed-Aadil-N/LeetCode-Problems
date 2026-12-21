@@ -86,6 +86,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0231-power-of-two](https://github.com/Mohamed-Aadil-N/LeetCode-Problems/tree/master/0231-power-of-two) |
 | [0441-arranging-coins](https://github.com/Mohamed-Aadil-N/LeetCode-Problems/tree/master/0441-arranging-coins) |
 | [0507-perfect-number](https://github.com/Mohamed-Aadil-N/LeetCode-Problems/tree/master/0507-perfect-number) |
+| [1281-subtract-the-product-and-sum-of-digits-of-an-integer](https://github.com/Mohamed-Aadil-N/LeetCode-Problems/tree/master/1281-subtract-the-product-and-sum-of-digits-of-an-integer) |
 | [1863-sum-of-all-subset-xor-totals](https://github.com/Mohamed-Aadil-N/LeetCode-Problems/tree/master/1863-sum-of-all-subset-xor-totals) |
 ## Memoization
 |  |
