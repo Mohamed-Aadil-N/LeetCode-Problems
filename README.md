@@ -145,6 +145,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0561-array-partition](https://github.com/Mohamed-Aadil-N/LeetCode-Problems/tree/master/0561-array-partition) |
 | [1054-distant-barcodes](https://github.com/Mohamed-Aadil-N/LeetCode-Problems/tree/master/1054-distant-barcodes) |
 | [1405-longest-happy-string](https://github.com/Mohamed-Aadil-N/LeetCode-Problems/tree/master/1405-longest-happy-string) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Mohamed-Aadil-N/LeetCode-Problems/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Sorting
 |  |
 | ------- |
@@ -163,6 +164,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0791-custom-sort-string](https://github.com/Mohamed-Aadil-N/LeetCode-Problems/tree/master/0791-custom-sort-string) |
 | [1054-distant-barcodes](https://github.com/Mohamed-Aadil-N/LeetCode-Problems/tree/master/1054-distant-barcodes) |
 | [2099-find-subsequence-of-length-k-with-the-largest-sum](https://github.com/Mohamed-Aadil-N/LeetCode-Problems/tree/master/2099-find-subsequence-of-length-k-with-the-largest-sum) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Mohamed-Aadil-N/LeetCode-Problems/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## String
 |  |
 | ------- |
@@ -184,6 +186,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1910-remove-all-occurrences-of-a-substring](https://github.com/Mohamed-Aadil-N/LeetCode-Problems/tree/master/1910-remove-all-occurrences-of-a-substring) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/Mohamed-Aadil-N/LeetCode-Problems/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/Mohamed-Aadil-N/LeetCode-Problems/tree/master/2060-check-if-an-original-string-exists-given-two-encoded-strings) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Mohamed-Aadil-N/LeetCode-Problems/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/Mohamed-Aadil-N/LeetCode-Problems/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3884-first-matching-character-from-both-ends](https://github.com/Mohamed-Aadil-N/LeetCode-Problems/tree/master/3884-first-matching-character-from-both-ends) |
 ## Recursion
@@ -235,6 +238,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1054-distant-barcodes](https://github.com/Mohamed-Aadil-N/LeetCode-Problems/tree/master/1054-distant-barcodes) |
 | [2099-find-subsequence-of-length-k-with-the-largest-sum](https://github.com/Mohamed-Aadil-N/LeetCode-Problems/tree/master/2099-find-subsequence-of-length-k-with-the-largest-sum) |
 | [2352-equal-row-and-column-pairs](https://github.com/Mohamed-Aadil-N/LeetCode-Problems/tree/master/2352-equal-row-and-column-pairs) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Mohamed-Aadil-N/LeetCode-Problems/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Union-Find
 |  |
 | ------- |
@@ -253,6 +257,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0561-array-partition](https://github.com/Mohamed-Aadil-N/LeetCode-Problems/tree/master/0561-array-partition) |
 | [0692-top-k-frequent-words](https://github.com/Mohamed-Aadil-N/LeetCode-Problems/tree/master/0692-top-k-frequent-words) |
 | [1054-distant-barcodes](https://github.com/Mohamed-Aadil-N/LeetCode-Problems/tree/master/1054-distant-barcodes) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Mohamed-Aadil-N/LeetCode-Problems/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Quicksort
 |  |
 | ------- |
