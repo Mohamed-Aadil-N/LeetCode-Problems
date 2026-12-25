@@ -29,6 +29,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0347-top-k-frequent-elements](https://github.com/Mohamed-Aadil-N/LeetCode-Problems/tree/master/0347-top-k-frequent-elements) |
 | [0446-arithmetic-slices-ii-subsequence](https://github.com/Mohamed-Aadil-N/LeetCode-Problems/tree/master/0446-arithmetic-slices-ii-subsequence) |
 | [0455-assign-cookies](https://github.com/Mohamed-Aadil-N/LeetCode-Problems/tree/master/0455-assign-cookies) |
+| [0485-max-consecutive-ones](https://github.com/Mohamed-Aadil-N/LeetCode-Problems/tree/master/0485-max-consecutive-ones) |
 | [0506-relative-ranks](https://github.com/Mohamed-Aadil-N/LeetCode-Problems/tree/master/0506-relative-ranks) |
 | [0525-contiguous-array](https://github.com/Mohamed-Aadil-N/LeetCode-Problems/tree/master/0525-contiguous-array) |
 | [0560-subarray-sum-equals-k](https://github.com/Mohamed-Aadil-N/LeetCode-Problems/tree/master/0560-subarray-sum-equals-k) |
