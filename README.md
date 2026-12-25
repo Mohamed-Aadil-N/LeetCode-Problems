@@ -88,6 +88,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0319-bulb-switcher](https://github.com/Mohamed-Aadil-N/LeetCode-Problems/tree/master/0319-bulb-switcher) |
 | [0441-arranging-coins](https://github.com/Mohamed-Aadil-N/LeetCode-Problems/tree/master/0441-arranging-coins) |
 | [0507-perfect-number](https://github.com/Mohamed-Aadil-N/LeetCode-Problems/tree/master/0507-perfect-number) |
+| [0672-bulb-switcher-ii](https://github.com/Mohamed-Aadil-N/LeetCode-Problems/tree/master/0672-bulb-switcher-ii) |
 | [1281-subtract-the-product-and-sum-of-digits-of-an-integer](https://github.com/Mohamed-Aadil-N/LeetCode-Problems/tree/master/1281-subtract-the-product-and-sum-of-digits-of-an-integer) |
 | [1863-sum-of-all-subset-xor-totals](https://github.com/Mohamed-Aadil-N/LeetCode-Problems/tree/master/1863-sum-of-all-subset-xor-totals) |
 ## Memoization
@@ -208,6 +209,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0231-power-of-two](https://github.com/Mohamed-Aadil-N/LeetCode-Problems/tree/master/0231-power-of-two) |
 | [0338-counting-bits](https://github.com/Mohamed-Aadil-N/LeetCode-Problems/tree/master/0338-counting-bits) |
 | [0461-hamming-distance](https://github.com/Mohamed-Aadil-N/LeetCode-Problems/tree/master/0461-hamming-distance) |
+| [0672-bulb-switcher-ii](https://github.com/Mohamed-Aadil-N/LeetCode-Problems/tree/master/0672-bulb-switcher-ii) |
 | [1863-sum-of-all-subset-xor-totals](https://github.com/Mohamed-Aadil-N/LeetCode-Problems/tree/master/1863-sum-of-all-subset-xor-totals) |
 | [3309-maximum-possible-number-by-binary-concatenation](https://github.com/Mohamed-Aadil-N/LeetCode-Problems/tree/master/3309-maximum-possible-number-by-binary-concatenation) |
 ## Simulation
@@ -274,6 +276,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0124-binary-tree-maximum-path-sum](https://github.com/Mohamed-Aadil-N/LeetCode-Problems/tree/master/0124-binary-tree-maximum-path-sum) |
 | [0200-number-of-islands](https://github.com/Mohamed-Aadil-N/LeetCode-Problems/tree/master/0200-number-of-islands) |
 | [0547-number-of-provinces](https://github.com/Mohamed-Aadil-N/LeetCode-Problems/tree/master/0547-number-of-provinces) |
+| [0672-bulb-switcher-ii](https://github.com/Mohamed-Aadil-N/LeetCode-Problems/tree/master/0672-bulb-switcher-ii) |
 | [0684-redundant-connection](https://github.com/Mohamed-Aadil-N/LeetCode-Problems/tree/master/0684-redundant-connection) |
 | [0733-flood-fill](https://github.com/Mohamed-Aadil-N/LeetCode-Problems/tree/master/0733-flood-fill) |
 | [1319-number-of-operations-to-make-network-connected](https://github.com/Mohamed-Aadil-N/LeetCode-Problems/tree/master/1319-number-of-operations-to-make-network-connected) |
@@ -389,6 +392,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0200-number-of-islands](https://github.com/Mohamed-Aadil-N/LeetCode-Problems/tree/master/0200-number-of-islands) |
 | [0547-number-of-provinces](https://github.com/Mohamed-Aadil-N/LeetCode-Problems/tree/master/0547-number-of-provinces) |
+| [0672-bulb-switcher-ii](https://github.com/Mohamed-Aadil-N/LeetCode-Problems/tree/master/0672-bulb-switcher-ii) |
 | [0684-redundant-connection](https://github.com/Mohamed-Aadil-N/LeetCode-Problems/tree/master/0684-redundant-connection) |
 | [0733-flood-fill](https://github.com/Mohamed-Aadil-N/LeetCode-Problems/tree/master/0733-flood-fill) |
 | [0994-rotting-oranges](https://github.com/Mohamed-Aadil-N/LeetCode-Problems/tree/master/0994-rotting-oranges) |
