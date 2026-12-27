@@ -94,6 +94,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0672-bulb-switcher-ii](https://github.com/Mohamed-Aadil-N/LeetCode-Problems/tree/master/0672-bulb-switcher-ii) |
 | [1281-subtract-the-product-and-sum-of-digits-of-an-integer](https://github.com/Mohamed-Aadil-N/LeetCode-Problems/tree/master/1281-subtract-the-product-and-sum-of-digits-of-an-integer) |
 | [1863-sum-of-all-subset-xor-totals](https://github.com/Mohamed-Aadil-N/LeetCode-Problems/tree/master/1863-sum-of-all-subset-xor-totals) |
+| [3894-traffic-signal-color](https://github.com/Mohamed-Aadil-N/LeetCode-Problems/tree/master/3894-traffic-signal-color) |
 ## Memoization
 |  |
 | ------- |
@@ -196,6 +197,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Mohamed-Aadil-N/LeetCode-Problems/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/Mohamed-Aadil-N/LeetCode-Problems/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3884-first-matching-character-from-both-ends](https://github.com/Mohamed-Aadil-N/LeetCode-Problems/tree/master/3884-first-matching-character-from-both-ends) |
+| [3894-traffic-signal-color](https://github.com/Mohamed-Aadil-N/LeetCode-Problems/tree/master/3894-traffic-signal-color) |
 ## Recursion
 |  |
 | ------- |
@@ -226,6 +228,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2352-equal-row-and-column-pairs](https://github.com/Mohamed-Aadil-N/LeetCode-Problems/tree/master/2352-equal-row-and-column-pairs) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/Mohamed-Aadil-N/LeetCode-Problems/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3842-toggle-light-bulbs](https://github.com/Mohamed-Aadil-N/LeetCode-Problems/tree/master/3842-toggle-light-bulbs) |
+| [3894-traffic-signal-color](https://github.com/Mohamed-Aadil-N/LeetCode-Problems/tree/master/3894-traffic-signal-color) |
 ## Hash Table
 |  |
 | ------- |
