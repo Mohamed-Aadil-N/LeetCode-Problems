@@ -11,7 +11,6 @@ class Solution {
                 res[i++] = ar;
             }
         }
-        System.out.println(Arrays.toString(res));
         return res[k-1] != null ? res[k-1]:"";
     }
 }
