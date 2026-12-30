@@ -48,6 +48,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1863-sum-of-all-subset-xor-totals](https://github.com/Mohamed-Aadil-N/LeetCode-Problems/tree/master/1863-sum-of-all-subset-xor-totals) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/Mohamed-Aadil-N/LeetCode-Problems/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [1992-find-all-groups-of-farmland](https://github.com/Mohamed-Aadil-N/LeetCode-Problems/tree/master/1992-find-all-groups-of-farmland) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/Mohamed-Aadil-N/LeetCode-Problems/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/Mohamed-Aadil-N/LeetCode-Problems/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2099-find-subsequence-of-length-k-with-the-largest-sum](https://github.com/Mohamed-Aadil-N/LeetCode-Problems/tree/master/2099-find-subsequence-of-length-k-with-the-largest-sum) |
 | [2104-sum-of-subarray-ranges](https://github.com/Mohamed-Aadil-N/LeetCode-Problems/tree/master/2104-sum-of-subarray-ranges) |
@@ -194,6 +195,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1844-replace-all-digits-with-characters](https://github.com/Mohamed-Aadil-N/LeetCode-Problems/tree/master/1844-replace-all-digits-with-characters) |
 | [1910-remove-all-occurrences-of-a-substring](https://github.com/Mohamed-Aadil-N/LeetCode-Problems/tree/master/1910-remove-all-occurrences-of-a-substring) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/Mohamed-Aadil-N/LeetCode-Problems/tree/master/1961-check-if-string-is-a-prefix-of-array) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/Mohamed-Aadil-N/LeetCode-Problems/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/Mohamed-Aadil-N/LeetCode-Problems/tree/master/2060-check-if-an-original-string-exists-given-two-encoded-strings) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Mohamed-Aadil-N/LeetCode-Problems/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/Mohamed-Aadil-N/LeetCode-Problems/tree/master/3561-resulting-string-after-adjacent-removals) |
@@ -251,6 +253,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0791-custom-sort-string](https://github.com/Mohamed-Aadil-N/LeetCode-Problems/tree/master/0791-custom-sort-string) |
 | [0997-find-the-town-judge](https://github.com/Mohamed-Aadil-N/LeetCode-Problems/tree/master/0997-find-the-town-judge) |
 | [1054-distant-barcodes](https://github.com/Mohamed-Aadil-N/LeetCode-Problems/tree/master/1054-distant-barcodes) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/Mohamed-Aadil-N/LeetCode-Problems/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2099-find-subsequence-of-length-k-with-the-largest-sum](https://github.com/Mohamed-Aadil-N/LeetCode-Problems/tree/master/2099-find-subsequence-of-length-k-with-the-largest-sum) |
 | [2352-equal-row-and-column-pairs](https://github.com/Mohamed-Aadil-N/LeetCode-Problems/tree/master/2352-equal-row-and-column-pairs) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Mohamed-Aadil-N/LeetCode-Problems/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
@@ -273,6 +276,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0561-array-partition](https://github.com/Mohamed-Aadil-N/LeetCode-Problems/tree/master/0561-array-partition) |
 | [0692-top-k-frequent-words](https://github.com/Mohamed-Aadil-N/LeetCode-Problems/tree/master/0692-top-k-frequent-words) |
 | [1054-distant-barcodes](https://github.com/Mohamed-Aadil-N/LeetCode-Problems/tree/master/1054-distant-barcodes) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/Mohamed-Aadil-N/LeetCode-Problems/tree/master/2053-kth-distinct-string-in-an-array) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Mohamed-Aadil-N/LeetCode-Problems/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Quicksort
 |  |
